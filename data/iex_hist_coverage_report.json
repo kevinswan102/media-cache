@@ -3,15 +3,16 @@
   "coverage": {
     "sp400": {
       "hf_metadata": 72,
-      "hf_plus_iex": 395,
-      "iex_additions_over_hf": 323,
-      "iex_hist_rows": 394,
+      "hf_plus_iex": 394,
+      "iex_additions_over_hf": 322,
+      "iex_hist_rows": 393,
       "iex_missing": [
         "BKH",
         "MOG-A",
         "NWE",
         "ROKU",
         "TCBI",
+        "VAL",
         "WBS"
       ],
       "missing_both": [
@@ -19,6 +20,7 @@
         "MOG-A",
         "NWE",
         "TCBI",
+        "VAL",
         "WBS"
       ],
       "requested": 400
@@ -27,8 +29,9 @@
       "hf_metadata": 444,
       "hf_plus_iex": 497,
       "iex_additions_over_hf": 53,
-      "iex_hist_rows": 492,
+      "iex_hist_rows": 490,
       "iex_missing": [
+        "AES",
         "AVB",
         "BF-B",
         "BRK-B",
@@ -36,6 +39,7 @@
         "EQR",
         "KVUE",
         "PSKY",
+        "TECH",
         "WBD"
       ],
       "missing_both": [
@@ -46,9 +50,9 @@
       "requested": 500
     }
   },
-  "date": "20261130",
-  "feed_size_bytes": 11930399120,
-  "generated_at_utc": "2026-12-02T08:29:19.841442+00:00",
+  "date": "20261202",
+  "feed_size_bytes": 10347646364,
+  "generated_at_utc": "2026-12-03T12:58:39.249762+00:00",
   "hf_symbol_metadata_error": null,
   "method": "last-sale trade reports with official IEX close; venue-only",
   "source": "IEX HIST TOPS v1.6",
@@ -74,7 +78,6 @@
     "AEE",
     "AEIS",
     "AEP",
-    "AES",
     "AFG",
     "AFL",
     "AGCO",
@@ -813,7 +816,6 @@
     "TAP",
     "TDG",
     "TDY",
-    "TECH",
     "TEL",
     "TER",
     "TEX",
@@ -873,7 +875,6 @@
     "USFD",
     "UTHR",
     "V",
-    "VAL",
     "VC",
     "VEEV",
     "VFC",
