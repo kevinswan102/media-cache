@@ -1,7 +1,7 @@
 {
   "artifacts": {
     "iex_hist_latest.json": {
-      "as_of_date": "20261202",
+      "as_of_date": "20261203",
       "coverage": {
         "sp400": {
           "requested": 400,
@@ -12,12 +12,12 @@
           "rows": 490
         }
       },
-      "generated_at": "2026-12-03T12:58:39.249762+00:00",
+      "generated_at": "2026-12-04T19:37:21.976357+00:00",
       "status": "ok",
       "symbol_count": 883
     },
     "public_macro_latest.json": {
-      "generated_at": "2026-12-03T12:58:39.330756+00:00",
+      "generated_at": "2026-12-04T19:37:22.049960+00:00",
       "sources_ok": [
         "bls",
         "treasury"
@@ -25,7 +25,7 @@
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-03T12:58:40.637196+00:00",
+  "generated_at": "2026-12-04T19:37:23.456946+00:00",
   "schema_version": 1,
   "status": "ok"
 }
