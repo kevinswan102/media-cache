@@ -902,5 +902,8 @@
     "XRAY",
     "YETI",
     "ZION"
+  ],
+  "index_etfs": [
+    "SPY"
   ]
 }

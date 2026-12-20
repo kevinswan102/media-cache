@@ -14,6 +14,7 @@ them over successive runs before using long-window technical signals.
 from __future__ import annotations
 
 import argparse
+from zoneinfo import ZoneInfo
 import csv
 from datetime import date as date_cls, datetime, timedelta, timezone
 import gzip
@@ -209,6 +210,19 @@ def _run_streaming_decode(
         return json.loads(stats_path.read_text(encoding="utf-8"))
     except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
         raise RuntimeError("stream parser did not produce valid statistics") from exc
+
+
+_ET = ZoneInfo("America/New_York")
+
+
+def _is_regular_session(timestamp: Any) -> bool:
+    """True for trades from 9:30 to 16:00 New York time (excludes extended hours)."""
+    try:
+        local = timestamp.astimezone(_ET)
+    except (AttributeError, ValueError):
+        return False
+    minutes = local.hour * 60 + local.minute
+    return 9 * 60 + 30 <= minutes < 16 * 60
 
 
 def _read_exact(stream: Any, size: int) -> bytes:
@@ -430,6 +444,8 @@ def _parse_fifo_stream(
                         item["volume"] += size
                         item["trade_count"] += 1
                         item["last_trade_timestamp"] = message["timestamp"].isoformat()
+                        if _is_regular_session(message["timestamp"]):
+                            item["regular_last_trade"] = price
                     elif message_type == "official_price":
                         price = float(message["price"])
                         if price <= 0:
@@ -483,6 +499,12 @@ def _daily_rows(
                 "trade_count": int(item.get("trade_count") or 0),
                 "last_trade_timestamp": item.get("last_trade_timestamp"),
                 "parser_errors": int(item.get("parse_errors") or 0),
+                # Last IEX trade before 16:00 ET; the regular-session close used
+                # for slow daily indicators (Close may include after-hours prints).
+                "regular_session_close": (
+                    round(float(item["regular_last_trade"]), 6)
+                    if item.get("regular_last_trade") else None
+                ),
                 "venue": "IEX only; not consolidated US market volume",
             },
         }
