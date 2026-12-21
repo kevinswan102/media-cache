@@ -33,7 +33,7 @@ scipy==1.15.3
 
 # Google / YouTube APIs
 google-auth-oauthlib==1.5.0
-oauthlib==4.0.0  # patched OAuth path validation
+oauthlib==4.0.1  # patched OAuth path validation
 google-auth-httplib2==0.3.1
 google-api-python-client==2.194.0
 
