@@ -1,6 +1,15 @@
 {
   "cache_output": "data/iex_hist_latest.json",
   "coverage": {
+    "index_etfs": {
+      "hf_metadata": 1,
+      "hf_plus_iex": 1,
+      "iex_additions_over_hf": 0,
+      "iex_hist_rows": 1,
+      "iex_missing": [],
+      "missing_both": [],
+      "requested": 1
+    },
     "sp400": {
       "hf_metadata": 72,
       "hf_plus_iex": 394,
@@ -50,9 +59,9 @@
       "requested": 500
     }
   },
-  "date": "20261218",
-  "feed_size_bytes": 10829593650,
-  "generated_at_utc": "2026-12-19T15:55:48.945469+00:00",
+  "date": "20261221",
+  "feed_size_bytes": 9093347736,
+  "generated_at_utc": "2026-12-22T17:51:10.294842+00:00",
   "hf_symbol_metadata_error": null,
   "method": "last-sale trade reports with official IEX close; venue-only",
   "source": "IEX HIST TOPS v1.6",
@@ -791,6 +800,7 @@
     "SPG",
     "SPGI",
     "SPXC",
+    "SPY",
     "SR",
     "SRE",
     "SSB",
