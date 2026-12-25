@@ -377,8 +377,9 @@ def _parse_fifo_stream(
     """
     from iex_parser.messages import decode_message
 
+    # IEX writes share classes with a dot (BRK.B); our lists use a dash (BRK-B).
     requested = {
-        str(symbol).strip().upper()
+        str(symbol).strip().upper().replace("-", "."): str(symbol).strip().upper()
         for symbol in json.loads(Path(symbols_file).read_text(encoding="utf-8"))
     }
     stats: dict[str, dict[str, Any]] = {}
@@ -423,6 +424,7 @@ def _parse_fifo_stream(
                     symbol = symbol_raw.decode("ascii", errors="ignore").strip().upper()
                     if symbol not in requested:
                         continue
+                    symbol = requested[symbol]
                     message_type = message.get("type")
                     if message_type == "trade_report":
                         price = float(message["price"])
