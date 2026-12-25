@@ -8,7 +8,9 @@ python-dotenv==1.2.2
 psutil==7.2.2
 
 # Market data
-yfinance==1.3.0
+# 1.3.0 gets an error page for every headline request since Yahoo changed
+# its news endpoint (Dec 2026); 1.9.0 restores it.
+yfinance==1.9.0
 # Explicit regex pin retained for compatibility with cached environments.
 regex==2026.1.15
 finnhub-python==2.4.28
