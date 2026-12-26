@@ -2,6 +2,15 @@
   "as_of_date": "20261224",
   "attribution": "Data provided for free by IEX. By accessing or using IEX Historical Data, you agree to the IEX Historical Data Terms of Use.",
   "coverage": {
+    "also_covered": {
+      "hf_metadata": 8,
+      "hf_plus_iex": 26,
+      "iex_additions_over_hf": 18,
+      "iex_hist_rows": 26,
+      "iex_missing": [],
+      "missing_both": [],
+      "requested": 26
+    },
     "index_etfs": {
       "hf_metadata": 1,
       "hf_plus_iex": 1,
@@ -22,12 +31,11 @@
     },
     "sp400": {
       "hf_metadata": 72,
-      "hf_plus_iex": 394,
-      "iex_additions_over_hf": 322,
-      "iex_hist_rows": 393,
+      "hf_plus_iex": 395,
+      "iex_additions_over_hf": 323,
+      "iex_hist_rows": 394,
       "iex_missing": [
         "BKH",
-        "MOG-A",
         "NWE",
         "ROKU",
         "TCBI",
@@ -36,7 +44,6 @@
       ],
       "missing_both": [
         "BKH",
-        "MOG-A",
         "NWE",
         "TCBI",
         "VAL",
@@ -48,12 +55,10 @@
       "hf_metadata": 444,
       "hf_plus_iex": 497,
       "iex_additions_over_hf": 53,
-      "iex_hist_rows": 490,
+      "iex_hist_rows": 492,
       "iex_missing": [
         "AES",
         "AVB",
-        "BF-B",
-        "BRK-B",
         "EA",
         "EQR",
         "KVUE",
@@ -69,7 +74,7 @@
       "requested": 500
     }
   },
-  "generated_at": "2026-12-25T17:28:10.039868+00:00",
+  "generated_at": "2026-12-26T16:41:39.809771+00:00",
   "limitations": "Daily/T+1 IEX venue reference data; not live and not consolidated. This file contains one day; it must be accumulated or merged with a longer history before 52-week signals are used.",
   "schema_version": 1,
   "source": "iex_hist",
@@ -963,6 +968,40 @@
         "parser_errors": 0,
         "regular_session_close": 100.28,
         "trade_count": 739,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "AGNC": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          8.23
+        ],
+        "High": [
+          8.23
+        ],
+        "Low": [
+          8.13
+        ],
+        "Open": [
+          8.13
+        ],
+        "Volume": [
+          324539
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T18:00:00.289297+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 8.23,
+        "trade_count": 948,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -3721,6 +3760,40 @@
         "version": "1.6"
       }
     },
+    "BE": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          210.64
+        ],
+        "High": [
+          220.58
+        ],
+        "Low": [
+          210.64
+        ],
+        "Open": [
+          218.41
+        ],
+        "Volume": [
+          78622
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T18:20:01.139867+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 210.64,
+        "trade_count": 2550,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "BEAM": {
       "as_of_date": "20261224",
       "bars": {
@@ -3785,6 +3858,40 @@
         "parser_errors": 0,
         "regular_session_close": 31.41,
         "trade_count": 1197,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "BF-B": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          27.735
+        ],
+        "High": [
+          27.91
+        ],
+        "Low": [
+          27.39
+        ],
+        "Open": [
+          27.425
+        ],
+        "Volume": [
+          81417
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:58.068891+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 27.735,
+        "trade_count": 1386,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -4295,6 +4402,40 @@
         "parser_errors": 0,
         "regular_session_close": 198.285,
         "trade_count": 451,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "BRK-B": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          588.21
+        ],
+        "High": [
+          588.345
+        ],
+        "Low": [
+          585.795
+        ],
+        "Open": [
+          586.8
+        ],
+        "Volume": [
+          27659
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:57.801410+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 588.21,
+        "trade_count": 1108,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -6067,6 +6208,40 @@
         "version": "1.6"
       }
     },
+    "CHYM": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          34.015
+        ],
+        "High": [
+          34.85
+        ],
+        "Low": [
+          33.91
+        ],
+        "Open": [
+          33.91
+        ],
+        "Volume": [
+          155822
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:58.100189+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 34.015,
+        "trade_count": 1615,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "CI": {
       "as_of_date": "20261224",
       "bars": {
@@ -7117,6 +7292,40 @@
         "parser_errors": 0,
         "regular_session_close": 363.42,
         "trade_count": 820,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "CORT": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          80.72
+        ],
+        "High": [
+          81.46
+        ],
+        "Low": [
+          79.91
+        ],
+        "Open": [
+          79.96
+        ],
+        "Volume": [
+          12838
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:50.480929+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 80.72,
+        "trade_count": 421,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -8855,6 +9064,40 @@
         "version": "1.6"
       }
     },
+    "DIA": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          504.51
+        ],
+        "High": [
+          504.78
+        ],
+        "Low": [
+          501.89
+        ],
+        "Open": [
+          502.22
+        ],
+        "Volume": [
+          10886
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:58.219691+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 504.51,
+        "trade_count": 413,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "DINO": {
       "as_of_date": "20261224",
       "bars": {
@@ -9701,6 +9944,40 @@
         "parser_errors": 0,
         "regular_session_close": 179.515,
         "trade_count": 635,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "EAT": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          219.56
+        ],
+        "High": [
+          221.04
+        ],
+        "Low": [
+          215.555
+        ],
+        "Open": [
+          215.67
+        ],
+        "Volume": [
+          16131
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:59.016828+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 219.56,
+        "trade_count": 536,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -11847,6 +12124,40 @@
         "version": "1.6"
       }
     },
+    "FERG": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          241.955
+        ],
+        "High": [
+          242.39
+        ],
+        "Low": [
+          240.62
+        ],
+        "Open": [
+          240.69
+        ],
+        "Volume": [
+          17979
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:59.822905+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 241.955,
+        "trade_count": 433,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "FFIN": {
       "as_of_date": "20261224",
       "bars": {
@@ -12523,6 +12834,40 @@
         "parser_errors": 0,
         "regular_session_close": 43.46,
         "trade_count": 1378,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "FORM": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          73.39
+        ],
+        "High": [
+          75.95
+        ],
+        "Low": [
+          72.805
+        ],
+        "Open": [
+          75.63
+        ],
+        "Volume": [
+          19813
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:41.346060+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 73.39,
+        "trade_count": 557,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -13441,6 +13786,40 @@
         "parser_errors": 0,
         "regular_session_close": 30.955,
         "trade_count": 2229,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "GKOS": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          279.52
+        ],
+        "High": [
+          281.49
+        ],
+        "Low": [
+          277.62
+        ],
+        "Open": [
+          279.64
+        ],
+        "Volume": [
+          16485
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:49.908925+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 279.52,
+        "trade_count": 487,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -15247,6 +15626,40 @@
         "version": "1.6"
       }
     },
+    "HUBS": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          160.85
+        ],
+        "High": [
+          161.68
+        ],
+        "Low": [
+          158.86
+        ],
+        "Open": [
+          159.05
+        ],
+        "Volume": [
+          14179
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:51.133901+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 160.85,
+        "trade_count": 593,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "HUM": {
       "as_of_date": "20261224",
       "bars": {
@@ -15379,6 +15792,40 @@
         "parser_errors": 0,
         "regular_session_close": 82.07,
         "trade_count": 465,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "HZN": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          76.67
+        ],
+        "High": [
+          76.68
+        ],
+        "Low": [
+          76.225
+        ],
+        "Open": [
+          76.54
+        ],
+        "Volume": [
+          21877
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:55.653270+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 76.67,
+        "trade_count": 723,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -16637,6 +17084,40 @@
         "parser_errors": 0,
         "regular_session_close": 41.16,
         "trade_count": 1044,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "JHX": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          24.58
+        ],
+        "High": [
+          24.765
+        ],
+        "Low": [
+          24.3
+        ],
+        "Open": [
+          24.43
+        ],
+        "Volume": [
+          143058
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:58.906375+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 24.58,
+        "trade_count": 1609,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -18239,6 +18720,40 @@
         "version": "1.6"
       }
     },
+    "LNG": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          314.66
+        ],
+        "High": [
+          315.67
+        ],
+        "Low": [
+          310.08
+        ],
+        "Open": [
+          310.08
+        ],
+        "Volume": [
+          34463
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:52.170379+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 314.66,
+        "trade_count": 1137,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "LNT": {
       "as_of_date": "20261224",
       "bars": {
@@ -19697,6 +20212,40 @@
         "parser_errors": 0,
         "regular_session_close": 77.46,
         "trade_count": 2019,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "MOG-A": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          340.29
+        ],
+        "High": [
+          344.06
+        ],
+        "Low": [
+          338.08
+        ],
+        "Open": [
+          339.795
+        ],
+        "Volume": [
+          11944
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:59.816666+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 340.29,
+        "trade_count": 566,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -23101,6 +23650,40 @@
         "version": "1.6"
       }
     },
+    "PAYC": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          245.3
+        ],
+        "High": [
+          247.12
+        ],
+        "Low": [
+          244.74
+        ],
+        "Open": [
+          245.11
+        ],
+        "Volume": [
+          6860
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:53.607243+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 245.3,
+        "trade_count": 352,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "PAYX": {
       "as_of_date": "20261224",
       "bars": {
@@ -24903,6 +25486,40 @@
         "version": "1.6"
       }
     },
+    "QQQ": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          679.39
+        ],
+        "High": [
+          683.45
+        ],
+        "Low": [
+          678.8
+        ],
+        "Open": [
+          679.12
+        ],
+        "Volume": [
+          284861
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T18:37:37.046002+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 679.39,
+        "trade_count": 4806,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "QUBT": {
       "as_of_date": "20261224",
       "bars": {
@@ -25137,6 +25754,40 @@
         "parser_errors": 0,
         "regular_session_close": 309.485,
         "trade_count": 761,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "RDDT": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          115.38
+        ],
+        "High": [
+          117.405
+        ],
+        "Low": [
+          114.945
+        ],
+        "Open": [
+          115.26
+        ],
+        "Volume": [
+          94104
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T18:03:13.888801+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 115.38,
+        "trade_count": 1753,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -25481,6 +26132,40 @@
         "version": "1.6"
       }
     },
+    "RIG": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          4.79
+        ],
+        "High": [
+          4.81
+        ],
+        "Low": [
+          4.755
+        ],
+        "Open": [
+          4.8
+        ],
+        "Volume": [
+          469981
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:56.770480+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 4.79,
+        "trade_count": 1278,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "RIOT": {
       "as_of_date": "20261224",
       "bars": {
@@ -25613,6 +26298,40 @@
         "parser_errors": 0,
         "regular_session_close": 56.46,
         "trade_count": 2084,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "RKT": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          15.64
+        ],
+        "High": [
+          15.82
+        ],
+        "Low": [
+          15.355
+        ],
+        "Open": [
+          15.43
+        ],
+        "Volume": [
+          1107897
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:57.036431+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 15.64,
+        "trade_count": 2279,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -27317,6 +28036,40 @@
         "version": "1.6"
       }
     },
+    "SKYD": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          8.74
+        ],
+        "High": [
+          8.805
+        ],
+        "Low": [
+          8.555
+        ],
+        "Open": [
+          8.58
+        ],
+        "Volume": [
+          741811
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T18:19:31.099311+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 8.74,
+        "trade_count": 3745,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "SLAB": {
       "as_of_date": "20261224",
       "bars": {
@@ -28639,6 +29392,40 @@
         "parser_errors": 0,
         "regular_session_close": 133.945,
         "trade_count": 774,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "SUI": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          124.945
+        ],
+        "High": [
+          125.0
+        ],
+        "Low": [
+          123.26
+        ],
+        "Open": [
+          123.31
+        ],
+        "Volume": [
+          16303
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:55.038139+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 124.945,
+        "trade_count": 401,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -30411,6 +31198,40 @@
         "version": "1.6"
       }
     },
+    "TXCP": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          84.61
+        ],
+        "High": [
+          84.98
+        ],
+        "Low": [
+          82.7
+        ],
+        "Open": [
+          84.55
+        ],
+        "Volume": [
+          5707
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:53.914211+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 84.61,
+        "trade_count": 231,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "TXN": {
       "as_of_date": "20261224",
       "bars": {
@@ -31771,6 +32592,40 @@
         "version": "1.6"
       }
     },
+    "VMRK": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          68.695
+        ],
+        "High": [
+          68.695
+        ],
+        "Low": [
+          67.45
+        ],
+        "Open": [
+          67.56
+        ],
+        "Volume": [
+          70454
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:57.771651+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 68.695,
+        "trade_count": 1216,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "VNO": {
       "as_of_date": "20261224",
       "bars": {
@@ -32209,6 +33064,40 @@
         "parser_errors": 0,
         "regular_session_close": 37.03,
         "trade_count": 832,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "VYLR": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          67.7
+        ],
+        "High": [
+          67.93
+        ],
+        "Low": [
+          67.27
+        ],
+        "Open": [
+          67.58
+        ],
+        "Volume": [
+          34934
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:59.231341+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 67.7,
+        "trade_count": 682,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
@@ -33709,6 +34598,74 @@
         "version": "1.6"
       }
     },
+    "ZBH": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          106.63
+        ],
+        "High": [
+          106.81
+        ],
+        "Low": [
+          105.66
+        ],
+        "Open": [
+          106.02
+        ],
+        "Volume": [
+          28690
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:54.308594+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 106.63,
+        "trade_count": 693,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "ZBRA": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          325.655
+        ],
+        "High": [
+          329.35
+        ],
+        "Low": [
+          324.43
+        ],
+        "Open": [
+          326.44
+        ],
+        "Volume": [
+          3968
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:49.260022+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 325.655,
+        "trade_count": 322,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
     "ZION": {
       "as_of_date": "20261224",
       "bars": {
@@ -33807,6 +34764,40 @@
         "parser_errors": 0,
         "regular_session_close": 289.72,
         "trade_count": 941,
+        "venue": "IEX only; not consolidated US market volume",
+        "version": "1.6"
+      }
+    },
+    "ZTS": {
+      "as_of_date": "20261224",
+      "bars": {
+        "Close": [
+          84.32
+        ],
+        "High": [
+          84.32
+        ],
+        "Low": [
+          82.84
+        ],
+        "Open": [
+          82.98
+        ],
+        "Volume": [
+          38556
+        ],
+        "dates": [
+          "20261224"
+        ]
+      },
+      "source": "iex_hist",
+      "source_metadata": {
+        "feed": "TOPS",
+        "last_trade_timestamp": "2026-12-24T17:59:55.099198+00:00",
+        "method": "official close plus IEX trade reports",
+        "parser_errors": 0,
+        "regular_session_close": 84.32,
+        "trade_count": 733,
         "venue": "IEX only; not consolidated US market volume",
         "version": "1.6"
       }
