@@ -20,6 +20,7 @@ from datetime import date as date_cls, datetime, timedelta, timezone
 import gzip
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import struct
@@ -45,6 +46,9 @@ DIRECT_FILE_URL = (
     "data%2Ffeeds%2F{date}%2F{date}_IEXTP1_TOPS1.6.pcap.gz?alt=media"
 )
 DIRECT_LOOKBACK_DAYS = 10
+# The site's own public list of company pages, so a company it starts following gets prices without a hand edit here.
+SITE_PAGES_URL = "https://top5stocks.netlify.app/stock/sitemap.xml"
+MAX_SITE_ADDITIONS = 300
 
 
 def _get_json(url: str) -> Any:
@@ -537,8 +541,34 @@ def _coverage(
     return report
 
 
+def _get_text(url: str) -> str:
+    request = Request(url, headers={"User-Agent": "Top5Stocks-IEX-Ingest/1.0"})
+    with urlopen(request, timeout=30) as response:
+        return response.read(5_000_000).decode("utf-8")
+
+
+def _site_additions(known: set[str], url: str, fetch=_get_text) -> set[str]:
+    """Tickers with a page on the site that the saved list lacks. Any trouble means none: the saved list always works."""
+    if not url:
+        return set()
+    try:
+        found = set(re.findall(r"<loc>https://[a-z0-9.-]+/stock/([A-Z]{1,5}(?:[.-][A-Z])?)</loc>", fetch(url)))
+    except Exception as exc:
+        print(f"Site page list unavailable ({exc}); using the saved list only", file=sys.stderr)
+        return set()
+    plain = {re.sub(r"[^A-Z]", "", symbol) for symbol in known}
+    new = {symbol for symbol in found if re.sub(r"[^A-Z]", "", symbol) not in plain}
+    if len(new) > MAX_SITE_ADDITIONS:
+        print(f"Site page list has {len(new)} unknown tickers; too many to trust, so none were added", file=sys.stderr)
+        return set()
+    return new
+
+
 def run(args: argparse.Namespace) -> dict[str, Any]:
     groups = _load_universe(Path(args.universe))
+    additions = _site_additions(set().union(*groups.values()), args.site_pages_url)
+    if additions:
+        groups["site_pages"] = additions
     requested = set().union(*groups.values())
     catalog_error = None
     try:
@@ -631,6 +661,7 @@ def main() -> int:
     parser.add_argument("--date", help="YYYYMMDD; blank uses latest TOPS v1.6")
     parser.add_argument("--catalog-url", default=CATALOG_URL)
     parser.add_argument("--hf-symbols-url", default=HF_SYMBOLS_URL)
+    parser.add_argument("--site-pages-url", default=SITE_PAGES_URL, help="Blank uses only the saved list")
     parser.add_argument(
         "--min-coverage",
         type=float,
