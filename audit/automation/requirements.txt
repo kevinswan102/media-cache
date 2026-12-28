@@ -26,7 +26,7 @@ imageio-ffmpeg==0.6.0
 
 # Text-to-speech
 google-cloud-texttospeech==2.36.0
-edge-tts==7.2.8
+edge-tts==7.4.2
 faster-whisper==1.2.1  # forced word-alignment for caption sync (Google TTS has no timepointing)
 # pydub removed — incompatible with Python 3.13 (audioop module dropped)
 
