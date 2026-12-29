@@ -74,7 +74,7 @@
       "requested": 500
     }
   },
-  "generated_at": "2026-12-29T10:57:11.865669+00:00",
+  "generated_at": "2026-12-29T18:22:12.699826+00:00",
   "limitations": "Daily/T+1 IEX venue reference data; not live and not consolidated. This file contains one day; it must be accumulated or merged with a longer history before 52-week signals are used.",
   "schema_version": 1,
   "source": "iex_hist",
