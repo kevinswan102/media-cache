@@ -4,7 +4,7 @@
   "description": "",
   "main": "src/worker.js",
   "scripts": {
-    "test": "node --test"
+    "test": "BUSINESS_MODE=${BUSINESS_MODE:-a} node --test"
   },
   "keywords": [],
   "author": "",
