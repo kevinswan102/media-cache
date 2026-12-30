@@ -5,7 +5,7 @@
  "price_basis": "IEX venue regular-session close (unadjusted)",
  "attribution": "Data provided for free by IEX. By accessing or using IEX Historical Data, you agree to the IEX Historical Data Terms of Use.",
  "terms_url": "https://www.iex.io/legal/hist-data-terms",
- "updated_at": "2026-12-29T18:22:13.647014+00:00",
+ "updated_at": "2026-12-30T10:57:41.427545+00:00",
  "dates": [
   "2026-11-17",
   "2026-11-18",
@@ -33,7 +33,8 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "closes": [
   732.41,
@@ -62,6 +63,7 @@
   728.61,
   734.48,
   740.08,
-  738.63
+  738.63,
+  736.26
  ]
 }
