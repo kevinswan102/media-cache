@@ -75,7 +75,7 @@
   },
   "date": "20261229",
   "feed_size_bytes": 6915182320,
-  "generated_at_utc": "2026-12-30T10:57:40.150182+00:00",
+  "generated_at_utc": "2026-12-30T18:08:39.277949+00:00",
   "hf_symbol_metadata_error": null,
   "method": "last-sale trade reports with official IEX close; venue-only",
   "source": "IEX HIST TOPS v1.6",
