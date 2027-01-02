@@ -24,12 +24,12 @@
           "rows": 492
         }
       },
-      "generated_at": "2027-01-01T18:43:29.659829+00:00",
+      "generated_at": "2027-01-02T17:17:18.466797+00:00",
       "status": "ok",
       "symbol_count": 1175
     },
     "public_macro_latest.json": {
-      "generated_at": "2027-01-01T18:43:29.767303+00:00",
+      "generated_at": "2027-01-02T17:17:18.572680+00:00",
       "sources_ok": [
         "bls",
         "treasury"
@@ -37,7 +37,7 @@
       "status": "ok"
     }
   },
-  "generated_at": "2027-01-01T18:43:30.756075+00:00",
+  "generated_at": "2027-01-02T17:17:19.505818+00:00",
   "schema_version": 1,
   "status": "ok"
 }
